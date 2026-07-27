@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+    <title>About | Home Muse — Designers & Guides</title>
+    <meta name="description" content="Home Muse is a collective of designers crafting inspirational home decor and practical solution guides." />
+
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-92TVVJ42TQW"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-92TVVJ42TQW');
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        'primary-foreground': '#FFFFFF',
+                        secondary: '#1F1F1F',
+                        'secondary-foreground': '#FFFFFF',
+                        accent: '#C5A059',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            font-family: 'Lato', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #444;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #666;
+        }
+
+        .header-scrolled {
+            background: rgba(0, 0, 0, 0.92);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .affiliate-disclosure {
+            background: #111;
+            font-size: 0.75rem;
+            color: #888;
+            padding: 0.5rem 1rem;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+
+        .accent-text {
+            color: #C5A059;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white antialiased">
+
+    <!-- Affiliate Disclosure Banner -->
+    <div class="affiliate-disclosure">
+        As an Amazon Associate I earn from qualifying purchases.
+    </div>
+
+    <!-- Header – consistent with homepage -->
+    <header class="fixed w-full top-0 z-50 transition-all duration-500 py-2 mt-8" id="header">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <div class="text-2xl sm:text-3xl font-bold tracking-widest cursor-pointer" onclick="window.location.href='/'">
+                <span class="text-white">HOME</span>
+                <span class="text-gray-400">MUSE</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="/" class="text-sm font-semibold uppercase tracking-[0.2em] hover:text-gray-400 transition-colors">Home</a>
+                <a href="#blog" class="text-sm font-semibold uppercase tracking-[0.2em] hover:text-gray-400 transition-colors">Blog</a>
+                <a href="#shop" class="text-sm font-semibold uppercase tracking-[0.2em] hover:text-gray-400 transition-colors text-accent">Shop Picks</a>
+                <a href="/about.html" class="text-sm font-semibold uppercase tracking-[0.2em] text-accent border-b border-accent/50 pb-1">About</a>
+                <a href="#contact" class="text-sm font-semibold uppercase tracking-[0.2em] hover:text-gray-400 transition-colors">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero / Title Section -->
+    <section class="relative pt-36 pb-20 md:pt-44 md:pb-28 bg-gradient-to-b from-black via-gray-950 to-black">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block mb-4 px-4 py-1 border border-accent/40 rounded-full text-xs tracking-widest text-gray-300">
+                Collective of Designers
+            </div>
+            <h1 class="text-5xl sm:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight">
+                We design <br /><span class="accent-text">homes with soul</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
+                Home Muse is a group of interior designers, stylists, and solution architects. We merge inspirational aesthetics with practical, real‑life home decor solutions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section – matching homepage style -->
+    <section id="contact" class="py-20 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-8 uppercase tracking-widest">Get In Touch</h2>
+            <p class="text-gray-400 max-w-xl mx-auto mb-10">Have questions about our decor picks or want to collaborate? Reach out below.</p>
+            <a href="mailto:hello@homemuse.com" class="inline-block bg-white text-black px-10 py-4 font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors">Email Us</a>
+        </div>
+    </section>
+
+    <!-- Footer – consistent with homepage -->
+    <footer class="bg-black border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-4">
+                <p class="text-2xl font-bold tracking-widest cursor-pointer inline-block" onclick="window.location.href='/'">
+                    <span class="text-white">HOME</span>
+                    <span class="text-gray-600">MUSE</span>
+                </p>
+            </div>
+            <p class="text-gray-600 text-sm tracking-wide italic">Inspiration Lives Here.</p>
+            <p class="text-gray-600 text-xs mt-4">© 2026 Home Muse. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        const header = document.getElementById('header');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+
+</body>
+</html>
